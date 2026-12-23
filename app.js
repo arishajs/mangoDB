@@ -10,8 +10,11 @@ const app = express();
 
 app.use(express.json());
 
-app.use("/users", studentRoutes);
+app.get("/", (req, res) => {
+    res.send("MongoDB API Server is Running!");
+});
 
+app.use("/users", studentRoutes);
 
 mongoose.connect(process.env.MONGO_URI)
     .then(() => {
@@ -21,7 +24,4 @@ mongoose.connect(process.env.MONGO_URI)
         console.log("MongoDB connection failed:", error.message);
     });
 
-
-app.listen(process.env.PORT || 5000, () => {
-    console.log("Server is running at port 5000");
-});
+export default app;
