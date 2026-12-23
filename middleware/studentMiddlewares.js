@@ -1,6 +1,6 @@
 const hmaraBanda = (req, res, next) => {
-    console.log("request done ")
-    req.ourClass = "web development"
+    console.log("han req are ha ")
+    req.ourClass = "web"
     next()
 }
 

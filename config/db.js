@@ -5,10 +5,10 @@ dotenv.config()
 
 
 
-const MONGO_URI = process.env.MONGO_URI
+const mongo_URL = process.env.MONGO_URL
 const connectDB = async () => {
     try {
-        await mongoose.connect(MONGO_URI, {
+        await mongoose.connect(mongo_URL, {
             dbName: "studentManagement"
         });
         console.log('MongoDB connected successfully');

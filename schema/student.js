@@ -3,7 +3,6 @@ const { Schema } = mongoose;
 
 const studentSchema = new Schema({
     name: String,
-
     course: String,
     age: Number,
 
